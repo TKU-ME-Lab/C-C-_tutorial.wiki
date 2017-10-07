@@ -1,4 +1,6 @@
-* 安裝步驟
+## 安裝步驟
 
-1. 首先前往[學生版校園授權軟體伺服站](http://www.ipcedu.tku.edu.tw/server-stu.htm)
-2.點選 貳.軟體安裝方法
+首先前往[學生版校園授權軟體伺服站](http://www.ipcedu.tku.edu.tw/server-stu.htm)
+![1](http://www.ipcedu.tku.edu.tw/server-stu.htm)
+
+點選 貳.軟體安裝方法
