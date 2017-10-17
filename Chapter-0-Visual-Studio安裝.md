@@ -5,21 +5,21 @@
 點選 貳,軟體安裝方法
 
  
-![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/setup1.png)
+![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C0/setup1.png)
 
 (一)連線網路磁碟機("連結設定方法")
 
 
-![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/setup2.png)
+![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C0/setup2.png)
 
 參、網路磁碟機連結方法
 
 
-![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/setup3.png)
+![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C0/setup3.png)
 
 將滑鼠移至桌面的左下角點擊旗標圖示，彈出開始選單→彈出開始選單後，至「檔案總管」點擊右鍵，點選「連線網路磁碟機」→在資料夾輸入\\software.tku.edu.tw\software (大小寫不拘)→再勾選「使用不同的認證連線」→完成→輸入帳號及預設密碼(生日後6碼)→確定 即可
 
 
-![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/setup4.png)
-![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/setup5.png)
+![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C0/setup4.png)
+![](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C0/setup5.png)
 
