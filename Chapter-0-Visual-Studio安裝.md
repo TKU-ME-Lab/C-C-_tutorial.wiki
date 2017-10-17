@@ -1,7 +1,7 @@
 ## 安裝步驟
 
 首先前往[學生版校園授權軟體伺服站](http://www.ipcedu.tku.edu.tw/server-stu.htm)
-![1](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/setup1.png)
+![setup pic](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/setup1.png)
 
 點選 貳,軟體安裝方法 
 
