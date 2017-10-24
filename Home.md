@@ -1,1 +1,6 @@
-Welcome to the C-C-_tutorial wiki!
+## Chapter 0
+* [Chapter 0 Visual Studio安裝](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-0-Visual-Studio%E5%AE%89%E8%A3%9D)
+* [Chapter 0.2 Visual Studio介面](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-0.2-Visual-Studio%E4%BB%8B%E9%9D%A2)
+## Chapter 1
+* [Chapter 1.1 C 程式結構](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-1.1-C--%E7%A8%8B%E5%BC%8F%E7%B5%90%E6%A7%8B)
+* [Chapter 1.2 變數,資料型別與常數](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-1.2-%E8%AE%8A%E6%95%B8,%E8%B3%87%E6%96%99%E5%9E%8B%E5%88%A5%E8%88%87%E5%B8%B8%E6%95%B8)
