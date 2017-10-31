@@ -4,4 +4,4 @@
 ## Chapter 1
 * [Chapter 1.1 C 程式結構](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-1.1-C--%E7%A8%8B%E5%BC%8F%E7%B5%90%E6%A7%8B)
 * [Chapter 1.2 變數,資料型別與常數](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-1.2-%E8%AE%8A%E6%95%B8,%E8%B3%87%E6%96%99%E5%9E%8B%E5%88%A5%E8%88%87%E5%B8%B8%E6%95%B8)
-* [Chapter 1.3 C 的運算](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-1.3-C-C--%E7%9A%84%E9%81%8B%E7%AE%97)
+* [Chapter 1.3 C 的運算](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-1.3--C--%E7%9A%84%E9%81%8B%E7%AE%97)
