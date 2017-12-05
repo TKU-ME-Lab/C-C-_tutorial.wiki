@@ -46,8 +46,6 @@
     變數名稱   F[0]   F[1]  F[2]  F[3]  F[4] 
      資料       5     -88    7     0     0
 
-
-
     #include <iostream>
 
     using namespace std;
