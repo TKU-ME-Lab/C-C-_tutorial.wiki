@@ -1,7 +1,7 @@
 ## 陣列
 陣列是由多個鄭烈元素所組成,每個陣列元素相當於一個變數,可用於儲存資料
 
-![c 3.1.1]()
+![c 3.1.1](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.1.1.png)
 
 ### 一維陣列的使用
 先宣告代表該陣列的陣列變數,語法如下:
@@ -27,7 +27,7 @@
 
 記憶體將會分配一塊連續的區域給陣列,用以儲存陣列裡的各元素的資料,如下圖
 
-![c 3.1.2]()
+![c 3.1.2](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.1.2.png)
 
     ex: int D = 100
         int C[D] = {0};  //陣列全部為0,初始化
@@ -46,6 +46,8 @@
     變數名稱   F[0]   F[1]  F[2]  F[3]  F[4] 
      資料       5     -88    7     0     0
 
+
+
     #include <iostream>
 
     using namespace std;
@@ -63,6 +65,8 @@
 	    }
 	    system("pause");
     }
+
+
 
     #include <iostream>
     #include <iomanip>
@@ -106,7 +110,7 @@
 
 完成整數型態的二維陣列 a[3][4]的宣告後,陣列元素排列方式,與儲存語法如下圖
 
-![C 3.1.3]()
+![C 3.1.3](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.1.3.png)
 
     ex: int A[3][4];
             A[0][0] = 12; 
@@ -122,13 +126,13 @@
             A[2][2] =  2; 
             A[2][3] =  1; 
 
-![C 3.1.4]()
+![C 3.1.4](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.1.4.png)
 
     ex: int B[3][5] = {{15,14,13,12,11},
                        {10, 9, 8, 7, 6},
                        { 5, 4, 3, 2, 1}};
 
-![C 3.1.5]()
+![C 3.1.5](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.1.5.png)
 
     #include <iostream>
 
