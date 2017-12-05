@@ -8,3 +8,5 @@
 ## Chapter 2
 * [Chapter 2.1 決策與條件選擇](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-2.1-%E6%B1%BA%E7%AD%96%E8%88%87%E6%A2%9D%E4%BB%B6%E9%81%B8%E6%93%87)
 * [Chapter 2.2 重複迴圈](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-2.2-%E9%87%8D%E8%A4%87%E8%BF%B4%E5%9C%88)
+## Chapter 3
+* [Chapter 3.1 陣列]()
