@@ -10,3 +10,5 @@
 * [Chapter 2.2 重複迴圈](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-2.2-%E9%87%8D%E8%A4%87%E8%BF%B4%E5%9C%88)
 ## Chapter 3
 * [Chapter 3.1 陣列](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-3.1-%E9%99%A3%E5%88%97)
+* [Chapter 3.2 字串](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-3.2-%E5%AD%97%E4%B8%B2)
+* [Chapter 3.3 指標](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-3.3-%E6%8C%87%E6%A8%99)
