@@ -31,7 +31,7 @@
 下圖將說明ptr指標變數、value變數與*ptr的關係：
 
 
-![c3.3.1]()
+![c3.3.1](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.1.png)
 
 
 請注意！您不可直接將值設定給指標變數，下面的敘述是錯誤的。因為ptr並未起始設定(讓ptr指向某記憶體空間)。
@@ -92,7 +92,7 @@ EX:
     a = &b;
 
 
-![c 3.3.2]()
+![c 3.3.2](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.2.png)
 
 
 EX:
@@ -104,24 +104,24 @@ EX:
     cout<<c<<endl;
 
 
-![c 3.3.3]()
+![c 3.3.3](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.3.png)
 
 
    int b = 10;
 
 
-![c 3.3.4]() 
+![c 3.3.4](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.4.png) 
 
 
     a = &b;
 
 
-![c 3.3.5]() 
+![c 3.3.5](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.5.png) 
 
 
     c=a;
 
-![c 3.3.6]() 
+![c 3.3.6](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.6.png) 
 
 
     cout<<c<<endl;
@@ -137,25 +137,25 @@ EX:
     cout<<*c<<endl;
 
 
-![c 3.3.7]()
+![c 3.3.7](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.7.png)
 
 
     int b = 15;
 
 
-![c 3.3.8]()
+![c 3.3.8](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.8.png)
 
 
     a = &b;
 
 
-![c 3.3.9]()
+![c 3.3.9](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.9.png)
 
 
     c=a;
 
 
-![c 3.3.10]()
+![c 3.3.10](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.10.png)
 
 
     cout<<c<<endl;
@@ -176,25 +176,25 @@ EX:
     cout<<b<<endl;
 
 
-![c 3.3.11]()
+![c 3.3.11](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.11.png)
 
 
     int b = -15;
 
 
-![c 3.3.12]()
+![c 3.3.12](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.12.png)
 
 
     a = &b;
 
 
-![c 3.3.13]()
+![c 3.3.13](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.13.png)
 
 
     c = a;
 
 
-![c 3.3.14]()
+![c 3.3.14](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.14.png)
 
 
     cout<<b<<endl;
@@ -205,7 +205,7 @@ EX:
     *c = 500;
 
 
-![c 3.3.15]()
+![c 3.3.15](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.15.png)
 
 
     cout<<*a<<endl;
@@ -227,25 +227,25 @@ EX:
     cout<<&b<<endl;
 
 
-![c 3.3.16]()
+![c 3.3.16](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.16.png)
 
 
     int *c=&a; int *d=&b;
 
 
-![c 3.3.17]()
+![c 3.3.17](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.17.png)
 
 
     *c = *c * *d;
 
 
-![c 3.3.18]()
+![c 3.3.18](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.18.png)
 
 
     *d = *c / *d + 20;
 
 
-![c 3.3.19]()
+![c 3.3.19](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.19.png)
 
 
     cout<<a<<endl;
@@ -276,7 +276,7 @@ EX:
     char *a = “a pig”;
 
 
-![c 3.3.20]()
+![c 3.3.20](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.20.png)
 
 
 ### 指標陣列
@@ -288,7 +288,7 @@ EX:
                      “Greta”  };
 
 
-![c 3.3.21]()
+![c 3.3.21](https://github.com/TKU-ME-Lab/C-C-_tutorial/blob/master/Picture/C_C%2B%2B/C3/c3.3.21.png)
 
 
     #include <iostream>
