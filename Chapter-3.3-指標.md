@@ -119,3 +119,210 @@ EX:
 ![c 3.3.5]() 
 
 
+    c=a;
+
+![c 3.3.6]() 
+
+
+    cout<<c<<endl;
+    螢幕輸出:   C3120
+
+EX:
+
+    int *a , *c;
+    int b = 15;
+    a = &b;
+    c = a;
+    cout<<c<<endl;
+    cout<<*c<<endl;
+
+
+![c 3.3.7]()
+
+
+    int b = 15;
+
+
+![c 3.3.8]()
+
+
+    a = &b;
+
+
+![c 3.3.9]()
+
+
+    c=a;
+
+
+![c 3.3.10]()
+
+
+    cout<<c<<endl;
+    cout<<*c<<endl;
+
+    螢幕輸出:   E3120
+               15
+
+EX:
+
+    int *a , *c;
+    int b = -15;a = &b;
+    c = a;
+    cout<<b<<endl;
+    *c = 500;
+    cout<<*a<<endl;
+    cout<<*c<<endl;
+    cout<<b<<endl;
+
+
+![c 3.3.11]()
+
+
+    int b = -15;
+
+
+![c 3.3.12]()
+
+
+    a = &b;
+
+
+![c 3.3.13]()
+
+
+    c = a;
+
+
+![c 3.3.14]()
+
+
+    cout<<b<<endl;
+    螢幕輸出:  -15
+
+
+
+    *c = 500;
+
+
+![c 3.3.15]()
+
+
+    cout<<*a<<endl;
+    cout<<*c<<endl;
+    cout<<b<<endl;
+    
+    螢幕輸出:  500
+              500
+              500
+
+EX:
+
+    int a,b; a = 20; b = 100;
+    int *c=&a; int *d=&b;
+    *c = *c * *d;
+    *d = *c / *d + 20;
+    cout<<a<<endl;
+    cout<<b<<endl;
+    cout<<&b<<endl;
+
+
+![c 3.3.16]()
+
+
+    int *c=&a; int *d=&b;
+
+
+![c 3.3.17]()
+
+
+    *c = *c * *d;
+
+
+![c 3.3.18]()
+
+
+    *d = *c / *d + 20;
+
+
+![c 3.3.19]()
+
+
+    cout<<a<<endl;
+    cout<<b<<endl;
+    cout<<&b<<endl;
+
+    螢幕輸出:  2000
+                40
+             E3104
+
+
+### 指標的初始
+
+    int a = 0；
+    int *b = &a；
+
+### 指標的錯誤宣告
+
+    int b;
+    int *a;
+    a = 10;    //錯誤
+    a = b;     //錯誤
+    a = &b;    //記憶體位置，正確
+
+### 初始char型態指標
+EX:
+    
+    char *a = “a pig”;
+
+
+![c 3.3.20]()
+
+
+### 指標陣列
+EX:
+
+    char *a[4] = {     “Mae”,
+                    “Arnold”,
+                    “Lassie”,
+                     “Greta”  };
+
+
+![c 3.3.21]()
+
+
+    #include <iostream>
+    using namespace std;
+
+    int main()
+    {
+	const char* pstr[] = { "Robert Redford", 
+		             "Hopalong Cassidy",
+		                       "Lassie",
+		                 "Slim Pickens",
+		                "Boris Karloff",
+    	                         "Oliver Hardy"  };
+
+	char* pstart = "Your lucky star is ";
+	int count = (sizeof pstr) / (sizeof pstr[0]);
+	int dice = 0;
+
+	cout << endl
+             << " Pick a lucky star!"
+	     << " Enter a number between 1 and " << count << ": ";
+	cin  >> dice;
+
+
+	cout << endl;
+	if (dice >= 1 && dice <= count)
+		cout << pstart << pstr[dice - 1];
+
+	else
+		cout << "Sorry, you haven't got a lucky star.";
+
+	cout << endl;
+	system("pause");
+	return 0;
+    }
+
+
