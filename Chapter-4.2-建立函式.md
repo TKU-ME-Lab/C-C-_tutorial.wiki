@@ -10,7 +10,8 @@
 若函式有回傳值時,則可運用下面的語法:  
     變數=函式名稱(參數一,參數二,...);
 
-Example:
+    Example:
+    
     void main()   //主程式開始
     {
          int my_sum;
@@ -23,7 +24,8 @@ Example:
          return...;
     }   //函式結束
 
-Example:
+    Example:
+    
     void test1(char a[32]);
     void test2(char b[30]);
     void main()
