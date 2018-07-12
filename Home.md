@@ -16,4 +16,4 @@
 * [Chapter 4.1 函式簡介](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-4.1-%E5%87%BD%E5%BC%8F%E7%B0%A1%E4%BB%8B)
 * [Chapter 4.2 建立函式](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-4.2-%E5%BB%BA%E7%AB%8B%E5%87%BD%E5%BC%8F)
 * [Chapter 4.3 參數傳遞](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-4.3-%E5%8F%83%E6%95%B8%E5%82%B3%E9%81%9E)
-* [Chapter 4.4 遞迴函數]
+* [Chapter 4.4 遞迴函數](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-4.4-%E9%81%9E%E8%BF%B4%E5%87%BD%E6%95%B8)
