@@ -13,3 +13,4 @@
 * [Chapter 3.2 字串](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-3.2-%E5%AD%97%E4%B8%B2)
 * [Chapter 3.3 指標](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-3.3-%E6%8C%87%E6%A8%99)
 ## Chapter 4
+* [Chapter 4.1 函式簡介]
