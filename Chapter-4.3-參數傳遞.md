@@ -16,6 +16,7 @@
 
 ## 傳值呼叫(call by value)
 呼叫函式時,將值傳入
+
     int sum(int value1,int value2)
     {    ...... }
 
