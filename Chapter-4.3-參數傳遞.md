@@ -28,6 +28,7 @@
 
 ## 傳址呼叫(call by address)
 呼叫函式時,將實際參數的位址傳入
+
     int arith(int *value1,int *value2)   //宣告函式,將形式參數宣告為指標型態
     {    ...... }   //函式結束
 
@@ -41,6 +42,7 @@
 
 ## 傳參考呼叫(call by reference)
 呼叫函式時,格式是傳入實際參數的值,而真正動作是將實際參數的位址傳入
+
     int arith(int &value1,int &value2)   //宣告函式,將形式參數宣告為參考型態
     {    ...... }   //函式結束
 
@@ -54,9 +56,11 @@
 
 ## 比較call by value與call by reference
 call by value
+
     函式的參數(a,b)與傳入的值(x1,x2)分別在不同的位址上
     所以不論(a,b)如何被變更,均不會影響(x1,x2)的值
 
 call by reference
+
     函式的參數(a,b)與傳入的值(x1,x2)是在同一位址上
     所以(a,b)被變更時,(x1,x2)的值均會變動
