@@ -24,6 +24,10 @@
          return...;
     }   //函式結束
 
+
+
+
+
     Example:
     
     void test1(char a[32]);
