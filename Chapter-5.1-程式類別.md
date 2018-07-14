@@ -70,7 +70,7 @@
 ## 範圍運算符號(::)
 1.在類別(class)外實現(implement)成員函數時,必須使用範圍運算符號(::)  
 2.範圍運算符號(::)將函數指定給宣告此成員函數原型的類別  
-  例如,利用Employee::inputEmp()將函數指定給Employee類別,  
+  例如,利用Employee::inputEmp()將函數指定給Employee類別  
   在類別外定義成員函數,可隱蔽函數的程式碼
 
     Class Employee
