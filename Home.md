@@ -19,3 +19,4 @@
 * [Chapter 4.4 遞迴函數](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-4.4-%E9%81%9E%E8%BF%B4%E5%87%BD%E6%95%B8)
 ## Chapter 5
 * [Chapter 5.1 程式類別](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-5.1-%E7%A8%8B%E5%BC%8F%E9%A1%9E%E5%88%A5)
+* [Chapter 5.2 建構子與解構子](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-5.2-%E5%BB%BA%E6%A7%8B%E5%AD%90%E8%88%87%E8%A7%A3%E6%A7%8B%E5%AD%90)
