@@ -101,7 +101,7 @@ this指標是類別內建指標,它將自動被傳遞給類別中所有非靜態
          }
          cout << endl;
          system("pause");
-         Return 0;
+         return 0;
     }
     //上面範例是建立Number類別物件陣列n[3],然後各元素呼叫自己的setNumber成員函數,讀取與設定元素的值
     再呼叫showNumber成員函數,讀取與 設定元素的num值.
