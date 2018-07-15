@@ -43,7 +43,7 @@ this指標是類別內建指標,它將自動被傳遞給類別中所有非靜態
              EmpId = 0;
              strcpy_s(name, "zzz");   
          }
-         void setEmp(int id,char *n)
+         void setEmp(int id,const char *n)
          {
              EmpId = id;
              strcpy_s(name,n);
@@ -62,9 +62,9 @@ this指標是類別內建指標,它將自動被傳遞給類別中所有非靜態
          emp1.outputEmp();
          emp1.setEmp(101,"TOM");
          emp1.outputEmp();
-         system(“cls”);
+         system("cls");
          system("pause");
-         Return 0;
+         return 0;
     }
 
 ## 物件陣列
