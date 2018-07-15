@@ -24,7 +24,8 @@ this指標是類別內建指標,它將自動被傳遞給類別中所有非靜態
          }
     };   //outputEmp函數中的 this->EmpId相當於Employee->EmpId
     但因為此敘述在類別內部,所以不能使用Employee->EmpId,而必須以this->EmpId或(*this). 
-    EmpId取得指標位址的EmpId的成員資料.同理,必須以this->name或(*this).name來取得指標位址的name成員的資料
+    EmpId取得指標位址的EmpId的成員資料.同理,必須以this->name或(*this).
+    name來取得指標位址的name成員的資料
 
 
     Example2:
@@ -102,5 +103,5 @@ this指標是類別內建指標,它將自動被傳遞給類別中所有非靜態
          system("pause");
          Return 0;
     }
-    //上面範例是建立Number類別物件陣列n[3],然後各元素呼叫自己的setNumber成員函數,讀取與設定元素的值.
+    //上面範例是建立Number類別物件陣列n[3],然後各元素呼叫自己的setNumber成員函數,讀取與設定元素的值
     再呼叫showNumber成員函數,讀取與 設定元素的num值.
