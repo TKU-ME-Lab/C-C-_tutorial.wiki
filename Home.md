@@ -22,3 +22,4 @@
 * [Chapter 5.2 建構子與解構子](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-5.2-%E5%BB%BA%E6%A7%8B%E5%AD%90%E8%88%87%E8%A7%A3%E6%A7%8B%E5%AD%90)
 * [Chapter 5.3 類別與指標](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-5.3-%E9%A1%9E%E5%88%A5%E8%88%87%E6%8C%87%E6%A8%99)
 * [Chapter 5.4 類別與函數](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-5.4-%E9%A1%9E%E5%88%A5%E8%88%87%E5%87%BD%E6%95%B8)
+* [Chapter 5.5 物件加法運算](https://github.com/TKU-ME-Lab/C-C-_tutorial/wiki/Chapter-5.5-%E7%89%A9%E4%BB%B6%E5%8A%A0%E6%B3%95%E9%81%8B%E7%AE%97)
